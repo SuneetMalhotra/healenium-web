@@ -49,6 +49,8 @@ Also you can set this value via -D or System properties, for example to turn off
 
 > score-cap - score value to enable healing with predefined probability of match (0.5 means that healing will be performed for new healed locators where probability of match with target one is >=50% )
 
+> heal-difference-warning - `false` by default. With `true`, a warning is logged when the kind, button type or name of a healed element differs from the recorded one. The healed element is still used. No warning does not mean the heal is correct: visible text, link targets and table rows are not compared
+
 > hlm.server.url - ip:port or name where hlm-backend instance is installed
 
 > hlm.imitator.url - ip:port or name where imitate instance is installed
