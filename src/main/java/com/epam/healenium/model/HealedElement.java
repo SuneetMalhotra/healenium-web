@@ -1,5 +1,6 @@
 package com.epam.healenium.model;
 
+import com.epam.healenium.treecomparing.Node;
 import com.epam.healenium.treecomparing.Scored;
 import lombok.Data;
 import lombok.experimental.Accessors;
@@ -12,5 +13,6 @@ public class HealedElement {
 
     private WebElement element;
     private Scored<By> scored;
+    private Node node;
 
 }
