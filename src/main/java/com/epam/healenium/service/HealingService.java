@@ -117,7 +117,7 @@ public class HealingService {
             Scored<By> byScored = new Scored<>(node.getScore(), locator);
             context.getElementIds().add(((RemoteWebElement) elements.get(0)).getId());
             HealedElement healedElement = new HealedElement();
-            healedElement.setElement(elements.get(0)).setScored(byScored);
+            healedElement.setElement(elements.get(0)).setScored(byScored).setNode(node.getValue());
             log.debug("Using {}, selector: {}", healedType, locator);
             return healedElement;
         }
